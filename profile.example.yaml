@@ -1,0 +1,381 @@
+# Copy to profile.yaml and fill in your own details. profile.yaml is gitignored.
+
+# ==========================================================================
+# YOUR APPLICATION PROFILE
+# Keep this file as profile.yaml
+# Fill in all placeholders with accurate information.
+# ==========================================================================
+
+# JOB ROLES
+target_roles:
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+
+# STRICT JOB TITLE FILTERS
+role_required_keywords:
+  "Frontend Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Frontend Web Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Web Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Junior Software Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Software Engineer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Associate Software Engineer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "UI Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "JavaScript Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "React Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Full Stack Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Python Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Graduate Engineer Trainee":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+  "Software Development Engineer":
+    - "<your-value>"
+    - "<your-value>"
+
+  "Application Developer":
+    - "<your-value>"
+    - "<your-value>"
+
+  "Web Application Developer":
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+# LOCATION PREFERENCES
+country_only: "<your-value>"
+current_city: "<your-value>"
+postal_code: "<your-value>"
+relocate_cities:
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+
+work_mode: "<your-value>"
+night_shift_ok: false
+weekend_ok: false
+
+# EXPERIENCE
+total_experience_years: 0
+current_employer: "<your-value>"
+current_title_official: "<your-value>"
+current_title_functional: "<your-value>"
+
+notice_period_days: 0
+immediately_available: true
+
+# SALARY
+current_ctc_lpa: 0
+expected_ctc_lpa: "<your-value>"
+ctc_disclosure_policy: "<your-value>"
+
+salary_floor_lpa: "<your-value>"
+
+# EDUCATION
+highest_qualification: "<your-value>"
+
+certifications:
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+
+# PRIMARY SKILLS
+skills_primary:
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+
+# ADDITIONAL / BASIC EXPOSURE
+skills_adjacent:
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+  - "<your-value>"
+
+# WORK HISTORY
+work_history_narrative: "<your-value>"
+  I am currently pursuing a B.Tech in Electronics and Communication
+  Engineering at Gayatri Vidya Parishad College of Engineering,
+  Visakhapatnam (2023-2027). I have practical knowledge of HTML, CSS,
+  JavaScript, SQL and Python. I have completed frontend and web
+  development internship experiences, working on responsive web pages
+  and user interface development. I am looking for entry-level
+  opportunities where I can improve my software development skills
+  and contribute to real-world projects.
+
+# COMPANY FILTERS
+company_exclude: []]
+company_include_only: []]
+
+# EXPERIENCE FILTERS
+seniority_floor_years: 0
+seniority_ceiling_years: 2
+
+# JOB FRESHNESS
+job_freshness_days: 3
+
+# APPLICATION LIMITS
+stop_after_n_applications: 20
+pace_seconds_between_actions: 30
+
+# HUMAN INPUT
+human_input_timeout_seconds: 120
+
+# SEARCH SETTINGS
+max_pages_per_role: 5
+
+# BROWSER SETTINGS
+browser_engine: "<your-value>"
+browser_mode: "<your-value>"
+
+# RESUME
+resume_file_name: "<your-value>"
+
+# ==========================================================================
+# APPLICANT CONTACT DETAILS (used for career pages & email confirmations)
+# Fill in your real details below. Placeholders are ignored safely.
+# ==========================================================================
+applicant:
+  full_name: "<your-value>"
+  email: "<your-value>"
+  phone: "<your-value>"
+  linkedin_url: "<your-value>"
+  github_url: "<your-value>"
+  portfolio_url: "<your-value>"
+
+# ==========================================================================
+# RESUME TAILORING (reorders real skills, internships & projects per JD)
+# Never invents fake skills, companies, degrees, or certifications.
+# ==========================================================================
+resume_tailoring:
+  enabled: true
+  min_match_score: "<your-value>"
+  always_tailor: "<your-value>"
+  use_llm_summary: "<your-value>"
+  output_dir: "<your-value>"
+
+resume_details:
+  skill_groups:
+    "Front-End":
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+    "Back-End & Data":
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+    "API Testing & Automation":
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+    "Core Concepts":
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+    "Tools & Practices":
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+      - "<your-value>"
+  experience:
+    - role: "<your-value>"
+      company: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+        - "<your-value>"
+    - role: "<your-value>"
+      company: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+        - "<your-value>"
+    - role: "<your-value>"
+      company: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+        - "<your-value>"
+  projects:
+    - name: "<your-value>"
+      stack: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+        - "<your-value>"
+    - name: "<your-value>"
+      stack: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+    - name: "<your-value>"
+      stack: "<your-value>"
+      bullets:
+        - "<your-value>"
+        - "<your-value>"
+  education:
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+
+# ==========================================================================
+# EMAIL CONFIRMATIONS (sends mail whenever a job is applied & verified)
+# Put SMTP credentials in .env (copy .env.example -> .env).
+# For Gmail, use an App Password (not your regular Gmail password).
+# ==========================================================================
+email_notifications:
+  enabled: true
+  to_email: "<your-value>"
+  notify_on_statuses:
+    - "<your-value>"
+  send_run_summary: true
+  smtp_host: "<your-value>"
+  smtp_port: 587
+  use_tls: true
+
+# ==========================================================================
+# MULTI-PORTAL SETTINGS
+# Run all enabled portals with: python apply_all.py
+# Or run specific ones: python apply_all.py --portals naukri,indeed,career_pages
+# ==========================================================================
+portals:
+  enabled:
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+    - "<your-value>"
+  per_portal_limit: "<your-value>"
+  parallel: "<your-value>"
+  match_any_target_role: "<your-value>"
+  skip_already_applied: "<your-value>"
+  apply_external_career_pages: "<your-value>"
+  require_confirm_before_submit: "<your-value>"
+
+# ==========================================================================
+# COMPANY CAREER PAGES
+# Add direct company career pages or ATS job boards (Greenhouse, Lever,
+# Ashby, Workday, or standard HTML career pages).
+# ==========================================================================
+career_pages:
+  max_jobs_per_page: 5
+  urls: []]
+  # Example entries:
+  # urls:
+  #   - name: "Example Tech"
+  #     url: "https://boards.greenhouse.io/exampletech"
+  #   - name: "Sample Labs"
+  #     url: "https://jobs.lever.co/samplelabs"
+  #   - name: "Startup Co"
+  #     url: "https://jobs.ashbyhq.com/startupco"
+  #   - "https://company.com/careers"
